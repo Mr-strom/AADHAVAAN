@@ -1,0 +1,48 @@
+# Aadhavaan Project TODO
+
+- [x] Establish the Field Notes design tokens for light and dark themes using charcoal, warm cream, forest green, sage, and amber.
+- [x] Build a responsive Windows and Android browser layout with a collapsible navigation shell and keyboard-accessible controls.
+- [x] Build the private username/password access screen with a permanent username display and a password-reset request state.
+- [x] Create invite-only community and workspace membership views with leader-managed access controls.
+- [x] Build Community chat with general chat, announcements, notifications, groups, private conversations, reactions, stickers, presence, and sound controls.
+- [x] Add neutral workspace supervision-policy notices without globally exposing any leader role.
+- [x] Build project-named workspace overview cards with member invitations, project activity, and hackathon context.
+- [x] Build focused workspace discussion with mentions, threads, code snippets, Markdown/project-file cards, GitHub links, and retained project history.
+- [x] Add workspace tasks, temporary-duration decision pins, and a retained-content search interface.
+- [x] Implement the stated retention model: temporary community content expires after 24 hours while project discussions and materials remain under separate retention rules.
+- [x] Build editable member profile views with GitHub, LinkedIn, broad Home/College location status, local-private-storage guidance, and private Panda-folder views.
+- [x] Build workspace-only call screens with Croc 20-second clips, Panda 20-second English note/transcription clips, Panda-folder storage, and Slot in-call chat.
+- [x] Build leader-only Team Access controls for account provisioning, password resets, deactivation, workspace access, and authorized read-only oversight.
+- [x] Extend the database schema and server procedures for workspaces, memberships, messages, tasks, pins, files, Panda clips, and role-gated access.
+- [x] Implement automatic CMRIT Bengaluru campus-only College/Unknown status handling with privacy-preserving UI states.
+- [x] Write unit tests for permissions, retention rules, Panda English clip constraints, and core server procedures.
+- [x] Verify the desktop and Android-responsive experience with visual checks and fix all surfaced layout issues.
+- [x] Create developer handoff documentation, privacy/safety rules, setup instructions, and focused Antigravity coding prompts for every major module.
+- [x] Review this tracker and mark every completed item before saving the final project checkpoint.
+- [x] Add a true collapsible desktop navigation state and verify desktop and mobile navigation behavior.
+- [x] Implement an interactive password-reset request state with clear user feedback.
+- [x] Add the permanent-username treatment to the profile flow.
+- [x] Connect community, group, and private-chat interactions to persisted message data with 24-hour temporary-chat expiry.
+- [x] Connect workspace creation, membership invitations, discussions, threads, tasks, temporary pins, files, and retained search to server procedures.
+- [x] Persist profile edits, campus-only location status, and private Panda-folder metadata with member-only access checks.
+- [x] Gate Team Access behind leader permissions and connect account provisioning and activation controls to server procedures.
+- [x] Add browser location-permission handling and document the CMRIT Bengaluru campus-only classification configuration.
+- [x] Add explicit privacy-safe geolocation states for loading, granted, denied, unavailable, and timeout cases.
+- [x] Hydrate profile form fields when authenticated member data arrives so saved defaults cannot overwrite persisted member data.
+- [x] Surface the CMRIT campus-only status and location-permission guidance clearly in the Profile and Settings UI.
+- [x] Expose and hydrate the persisted member email before profile saves so no field can be unintentionally cleared.
+- [x] Add regression coverage for profile-field hydration and unintended clearing prevention.
+- [x] Configure the published cron-only cleanup schedule for expired temporary community messages.
+- [x] Audit and fix the reported UI and feature issues once the owner provides a reproducible list or screenshots.
+- [x] Expand the Aadhavaan handoff into a complete source archive, final build specification, UI reference, deployment notes, and Antigravity module prompts.
+- [x] Save and verify the final post-publish hardening checkpoint before delivering the complete package.
+- [x] Connect group and private conversations to the live temporary-chat procedures and verify the shared 24-hour expiry behavior.
+- [x] Wire retained workspace tasks, temporary pins, and retained search to live server procedures with permission checks.
+- [x] Implement owner-private Croc 20-second capture and storage with workspace membership validation.
+- [x] Add regression tests for all temporary-chat room types and for ownership of Panda, Croc, and Slot call artifacts.
+- [x] Fix the authenticated platform-leader to Aadhavaan member-session bridge so member-only queries never surface an uncaught sign-in error.
+- [x] Add a regression test for the platform-authenticated leader entry flow and member-only query gating.
+- [x] Verify in the browser that a platform-authenticated user without an Aadhavaan member session sees the access gate with no uncaught query error.
+- [x] Add focused client-side regression coverage for the non-throwing Aadhavaan session gate.
+- [x] Reproduce the original from_webdev platform-authenticated and no-member-session scenario before marking the session-gate fix final.
+
